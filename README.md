@@ -13,7 +13,6 @@ OmniFood is a modern, responsive website that offers **healthy meal delivery ser
 
 - HTML5
 - CSS3
-- JavaScript (for interactivity)
 - Responsive design with Flexbox/Grid
 
 ## Installation
